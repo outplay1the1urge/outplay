@@ -106,7 +106,7 @@ button{font:inherit;color:inherit}
 <p class="sub" style="font-size:17px">Pokonaj chętkę po swojemu. Bez wykładów, bez kasowania postępów.</p>
 </div>
 <button class="btn lime-btn" data-go="o2">Mam 18+. Zaczynamy</button>
-<p class="sub" style="text-align:center;font-size:13px">Tylko dla dorosłych. Prototyp: twoje dane zostają na tym urządzeniu.</p>
+<p class="sub" style="text-align:center;font-size:13px">Tylko dla dorosłych. Postępy zapisujemy na tym urządzeniu i w kopii zapasowej na serwerach w UE.</p>
 </section>
 
 <section class="scr grey" id="o2">
@@ -374,8 +374,6 @@ button{font:inherit;color:inherit}
 <div class="top" style="margin-top:4px"><h1 class="h1" id="meName" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Ja</h1><button class="back" data-go="settings" aria-label="Ustawienia"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A0F3C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>
 <div class="card" style="padding:16px 18px;display:flex;align-items:center;gap:14px"><div class="orb o-lime" id="meLv" style="width:58px;height:58px;display:grid;place-items:center;font:800 20px Unbounded,sans-serif;color:var(--ink);box-shadow:0 10px 16px rgba(26,15,60,.2)">1</div><div style="flex:1;display:flex;flex-direction:column;gap:6px"><span class="u" id="meRank" style="font-weight:800;font-size:17px">Rozgrzewka</span><div class="bar" style="background:var(--grey);height:10px"><i class="o-lime" id="meBar" style="width:0"></i></div><span class="sub" id="meNext" style="font-size:12px"></span></div></div>
 <p class="sub" id="meStats" style="font-weight:700;font-size:13px;margin-top:-4px;text-align:center"></p>
-<style>.calTop{display:flex;align-items:center;justify-content:space-between}.calNav{width:38px;height:38px;border-radius:50%;border:0;background:var(--grey);display:grid;place-items:center;cursor:pointer}.calNav:disabled{opacity:.3;cursor:default}.calGrid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;justify-items:center}.calGrid b{font-size:11px;font-weight:800;color:var(--muted)}.cd{width:100%;max-width:38px;aspect-ratio:1;border-radius:50%;border:0;background:none;font:700 13px Manrope,sans-serif;color:rgba(26,15,60,.28);display:grid;place-items:center;padding:0}.cd.past{background:var(--grey);color:rgba(26,15,60,.6);cursor:pointer}.cd.win{background:radial-gradient(circle at 32% 26%,#F6FFD6,#D4FF5C 22%,#B2EA2E 55%,#6E9E0E);color:var(--ink);font-weight:800;cursor:pointer;box-shadow:0 4px 8px rgba(110,158,14,.35),inset 0 -2px 3px rgba(0,0,0,.08)}.cd.today{background:#fff;color:var(--cobalt,#2236F5);font-weight:800;box-shadow:inset 0 0 0 2.5px #2236F5;cursor:pointer}.calLeg{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;font-size:12px;font-weight:700;color:var(--muted)}.calLeg span{display:flex;align-items:center;gap:6px}.calLeg i{width:12px;height:12px;border-radius:50%;display:block}</style>
-<div class="card" id="calCard" style="padding:16px 16px 14px;display:flex;flex-direction:column;gap:12px"><div class="calTop"><button class="calNav" id="calPrev" aria-label="Poprzedni miesiąc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1A0F3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button><span class="u" id="calMonth" style="font-weight:800;font-size:15px"></span><button class="calNav" id="calNext" aria-label="Następny miesiąc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1A0F3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div><div id="calBody" style="display:flex;flex-direction:column;gap:12px"><div style="display:flex;align-items:baseline;justify-content:center;gap:8px"><span id="calN" style="font:800 30px Unbounded,sans-serif;color:var(--ink)">0</span><span class="sub" id="calNL" style="font-weight:700;font-size:14px"></span></div><div class="calGrid"><b>Pn</b><b>Wt</b><b>Śr</b><b>Cz</b><b>Pt</b><b>Sb</b><b>Nd</b></div><div class="calGrid" id="calDays"></div><div class="calLeg"><span><i class="o-lime"></i>mniej niż zwykle</span><span><i style="background:var(--grey)"></i>zwykły dzień</span><span><i style="background:#fff;box-shadow:inset 0 0 0 2px #2236F5"></i>dziś</span></div><p class="sub" id="calTot" style="font-size:12px;text-align:center;font-weight:700"></p></div><p class="sub" id="calEmpty" hidden style="text-align:center;font-size:14px">Ustaw swoje nawyki, a tu pojawią się Twoje dni.</p></div>
 <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:10px"><span class="u" style="font-weight:700;font-size:15px">Twoje powody</span><div id="meReasons" style="display:flex;flex-direction:column;gap:6px"></div><button class="btn white-btn" data-go="o3" style="border:1.5px solid var(--ink);min-height:50px">Dodaj</button></div>
 <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:10px"><span class="u" style="font-weight:700;font-size:15px">Na co lubisz wydawać</span><p class="sub" id="meCats"></p><button class="btn white-btn" data-go="o2c" style="border:1.5px solid var(--ink);min-height:50px">Dodaj</button></div>
 </section>
@@ -395,7 +393,7 @@ button{font:inherit;color:inherit}
 <div class="card" style="padding:4px 18px">
 <div class="srow"><span><b>Twoje nawyki</b><small id="meHabits"></small></span><button class="chip" data-go="o2b" style="min-height:40px;font-size:14px">Zmień</button></div>
 </div>
-<div class="card" style="padding:18px;display:flex;flex-direction:column;gap:10px"><span class="u" style="font-weight:700;font-size:15px">Dane</span><p class="sub" style="font-size:13px">Prototyp: wszystko zapisuje się tylko w tej przeglądarce. Usuń dane, żeby przejść start jeszcze raz od zera.</p><button class="btn white-btn" id="resetBtn" style="border:1.5px solid var(--ink);min-height:50px">Usuń wszystkie dane</button><div id="resetAsk" hidden style="display:flex;gap:8px"><button class="btn lime-btn" id="resetYes" style="flex:1;min-height:50px;font-size:13px">Tak, usuń</button><button class="btn white-btn" id="resetNo" style="flex:1;min-height:50px">Zostaw</button></div></div>
+<div class="card" style="padding:18px;display:flex;flex-direction:column;gap:10px"><span class="u" style="font-weight:700;font-size:15px">Dane</span><p class="sub" style="font-size:13px">Postępy zapisują się w tej przeglądarce i w kopii zapasowej na serwerach w UE. Usuń dane, żeby skasować obie kopie i przejść start jeszcze raz od zera.</p><button class="btn white-btn" id="resetBtn" style="border:1.5px solid var(--ink);min-height:50px">Usuń wszystkie dane</button><div id="resetAsk" hidden style="display:flex;gap:8px"><button class="btn lime-btn" id="resetYes" style="flex:1;min-height:50px;font-size:13px">Tak, usuń</button><button class="btn white-btn" id="resetNo" style="flex:1;min-height:50px">Zostaw</button></div></div>
 </section>
 
 <nav id="nav" aria-label="Menu główne">
@@ -405,6 +403,7 @@ button{font:inherit;color:inherit}
 </nav>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
@@ -412,11 +411,21 @@ const K='sharp-quitter-proto-pl-v1', DAY=864e5;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let S=null;
 try{S=JSON.parse(localStorage.getItem(K))}catch(e){}
-const fresh=()=>({name:'',reasons:[],start:Date.now(),xp:0,loops:[],smoked:[],firstNo:[],perDay:0,packPrice:0,packSize:20,moneyStart:0,goals:[]});
+const fresh=()=>({name:'',reasons:[],start:Date.now(),xp:0,loops:[],smoked:[],firstNo:[],perDay:0,packPrice:0,packSize:20,moneyStart:0});
 if(!S||typeof S!=='object')S=fresh();
-if(!Array.isArray(S.goals))S.goals=S.perDay?[{t:dayStartOf(S.moneyStart||S.start),n:S.perDay}]:[];
-function goalOn(ds){const g=S.goals;if(!g.length)return S.perDay;let n=g[0].n;for(const x of g)if(x.t<=ds)n=x.n;return n}
-const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+/* cloud backup: Supabase (EU). The browser copy stays the main one; the cloud copy is a backup per anonymous user. */
+const SB_URL='https://aeyyybinkkspuuwofubo.supabase.co',SB_KEY='sb_publishable_8VPilCx_hgVB-aq1UWwn2w_m36_X-5s';
+let SB=null,sbUser=null,pushT=0,pushDirty=false;
+async function cloudFlush(){if(!SB||!sbUser||!pushDirty)return;pushDirty=false;try{const{error}=await SB.from('progress').upsert({user_id:sbUser.id,data:S,updated_at:new Date().toISOString()});if(error){pushDirty=true;console.warn('[cloud] save failed',error.message)}}catch(e){pushDirty=true;console.warn('[cloud] save failed',e)}}
+function cloudPush(){pushDirty=true;if(!sbUser)return;clearTimeout(pushT);pushT=setTimeout(cloudFlush,1500)}
+async function cloudInit(){try{if(!window.supabase||!window.supabase.createClient)return;
+ SB=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,storageKey:'sharp-quitter-auth'}});
+ let{data:{session}}=await SB.auth.getSession();
+ if(!session){const r=await SB.auth.signInAnonymously();if(r.error)throw r.error;session=r.data.session}
+ sbUser=session&&session.user;if(!sbUser)return;pushDirty=true;cloudFlush()}catch(e){SB=null;sbUser=null;console.warn('[cloud] offline, saving on this device only',e)}}
+async function cloudReset(){const u=sbUser;sbUser=null;clearTimeout(pushT);if(!SB||!u)return;try{const{error}=await SB.from('progress').delete().eq('user_id',u.id);if(error)console.warn('[cloud] delete failed',error.message);await SB.auth.signOut()}catch(e){console.warn('[cloud] reset failed',e)}cloudInit()}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){clearTimeout(pushT);cloudFlush()}});
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}cloudPush()};
 const RANKS=[['Rozgrzewka',0],['Sparing',200],['Ring',600],['Twarda sztuka',1500],['Nokaut',3000],['Pas mistrzowski',6000],['Legenda',12000],['Sharp Quitter',25000]];
 const pl=(n,a,b,c)=>n===1?a:(n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14))?b:c;
 const sh='box-shadow:0 10px 14px rgba(26,15,60,.25)';
@@ -516,7 +525,7 @@ enter.o2b=()=>{if(S.perDay)$('#hDay').value=S.perDay;if(S.packPrice)$('#hPrice')
 $('#o2b').addEventListener('click',e=>{const b=e.target.closest('[data-step]');if(!b)return;const inp=$('#'+b.dataset.step),inc=+inp.dataset.inc;let v=num(inp.value);if(isNaN(v))v=+inp.dataset.min;v=Math.min(+inp.dataset.max,Math.max(+inp.dataset.min,Math.round((v+inc*+b.dataset.d)/inc)*inc));inp.value=String(v).replace('.',',')});
 $('#habitsNext').onclick=()=>{const d=Math.round(num($('#hDay').value)),pr=num($('#hPrice').value),pk=Math.round(num($('#hPack').value));
  if(!(d>=1&&d<=80)){toast('Podaj liczbę od 1 do 80');return}if(!(pr>0&&pr<=100)){toast('Podaj cenę paczki');return}if(!(pk>=5&&pk<=50)){toast('Podaj liczbę sztuk w paczce');return}
- const editing=!!S.reasons.length;S.perDay=d;{const t=dayStartOf(Date.now()),last=S.goals[S.goals.length-1];if(last&&last.t===t)last.n=d;else if(!last||last.n!==d)S.goals.push({t,n:d})}S.packPrice=pr;S.packSize=pk;if(!S.moneyStart)S.moneyStart=Date.now();save();
+ const editing=!!S.reasons.length;S.perDay=d;S.packPrice=pr;S.packSize=pk;if(!S.moneyStart)S.moneyStart=Date.now();save();
  if(editing){go('settings');toast('Zapisane')}else go('o2c')};
 const CATS={
  jedzenie:{ph:'na następne wyjście na kawę',label:'Kawa i jedzenie na mieście',items:[['Kawa na mieście',16],['Bubble tea',22],['Brunch',55],['Sushi dla dwojga',160],['Kolacja w dobrej restauracji',320]]},
@@ -542,7 +551,7 @@ const GOAL_IC=['o-lime','o-pink','o-chrome','o-ribbed'];
 function dayStartOf(t){const d=new Date(t);d.setHours(0,0,0,0);return d.getTime()}
 function smokedOn(ds){const de=new Date(ds);de.setDate(de.getDate()+1);return S.smoked.filter(x=>x.t>=ds&&x.t<de.getTime()).length}
 function money(){if(!S.perDay)return{saved:0,avoided:0};const ppc=S.packPrice/S.packSize,now=Date.now();let saved=0,avoided=0,ds=dayStartOf(S.moneyStart);
- while(ds<=now){const n=new Date(ds);n.setDate(n.getDate()+1);const de=n.getTime(),from=Math.max(ds,S.moneyStart),to=Math.min(de,now),frac=Math.max(0,(to-from)/(de-ds)),skip=Math.max(0,goalOn(ds)*frac-smokedOn(ds));avoided+=skip;saved+=skip*ppc;ds=de}
+ while(ds<=now){const n=new Date(ds);n.setDate(n.getDate()+1);const de=n.getTime(),from=Math.max(ds,S.moneyStart),to=Math.min(de,now),frac=Math.max(0,(to-from)/(de-ds)),skip=Math.max(0,S.perDay*frac-smokedOn(ds));avoided+=skip;saved+=skip*ppc;ds=de}
  return{saved,avoided,ppc}}
 function buyLine(v){return todayPhrase()}
 $('#nameIn').addEventListener('keydown',e=>{if(e.key==='Enter')$('#nameNext').click()});
@@ -922,29 +931,8 @@ enter.wallet=()=>{const m=money(),v=m.saved,a=Math.floor(m.avoided),main=todayPh
  $('#wAlt').innerHTML=myCats().map(k=>CATS[k].ph).filter(p=>p!==main).map(p=>`<span class="chip on" style="display:inline-flex;align-items:center;color:var(--ink)">${p}</span>`).join('')};
 
 /* trophies & me */
-const MNOM=['Styczeń','Luty','Marzec','Kwiecień','Maj','Czerwiec','Lipiec','Sierpień','Wrzesień','Październik','Listopad','Grudzień'],MGEN=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
-let calOff=0;
-function calStart(){return dayStartOf(S.moneyStart||S.start)}
-function isWin(ds){return smokedOn(ds)<goalOn(ds)}
-function calTotal(){const t0=dayStartOf(Date.now());let n=0;for(let d=new Date(calStart());d.getTime()<t0;d.setDate(d.getDate()+1))if(isWin(d.getTime()))n++;return n}
-function calRender(){const has=S.perDay>0;$('#calBody').hidden=!has;$('#calEmpty').hidden=has;
- const now=new Date(),st=new Date(calStart()),y0=now.getFullYear(),m0=now.getMonth(),maxBack=(y0-st.getFullYear())*12+(m0-st.getMonth());
- calOff=Math.max(0,Math.min(calOff,maxBack));const v=new Date(y0,m0-calOff,1),y=v.getFullYear(),m=v.getMonth();
- $('#calMonth').textContent=MNOM[m]+' '+y;$('#calPrev').disabled=calOff>=maxBack;$('#calNext').disabled=calOff<=0;
- if(!has)return;
- const t0=dayStartOf(Date.now()),s0=calStart(),lead=(v.getDay()+6)%7,dim=new Date(y,m+1,0).getDate();let wins=0,h='';
- for(let i=0;i<lead;i++)h+='<span></span>';
- for(let d=1;d<=dim;d++){const ds=new Date(y,m,d).getTime();let c='cd';
-  if(ds===t0)c+=' today';else if(ds<t0&&ds>=s0){if(isWin(ds)){c+=' win';wins++}else c+=' past'}
-  h+=`<button class="${c}" data-ds="${ds}">${d}</button>`}
- $('#calDays').innerHTML=h;$('#calN').textContent=wins;$('#calNL').textContent=pl(wins,'dzień','dni','dni')+' poniżej Twojej normy';
- $('#calTot').textContent='Od startu: '+calTotal()}
-$('#calPrev').onclick=()=>{calOff++;SFX.tick&&SFX.tick();calRender()};
-$('#calNext').onclick=()=>{calOff--;SFX.tick&&SFX.tick();calRender()};
-$('#calDays').onclick=e=>{const b=e.target.closest('.cd');if(!b||!(b.classList.contains('past')||b.classList.contains('win')||b.classList.contains('today')))return;const ds=+b.dataset.ds,d=new Date(ds),n=smokedOn(ds);
- toast((ds===dayStartOf(Date.now())?'Dziś':d.getDate()+' '+MGEN[d.getMonth()])+': '+n+' (zwykle '+goalOn(ds)+')')};
 enter.me=()=>{const r=rank(),lo=RANKS[r.i][1],hi=r.next?r.next[1]:lo+1;$('#meLv').textContent=r.i+1;$('#meRank').textContent=r.name;$('#meBar').style.width=Math.min(100,(S.xp-lo)/(hi-lo)*100)+'%';$('#meNext').textContent=r.next?'Jeszcze '+(r.next[1]-S.xp)+' XP do: '+r.next[0]:'Najwyższy poziom.';
- const days=Math.max(1,Math.floor((Date.now()-dayStartOf(S.start))/DAY)+1),wins=S.loops.length+S.firstNo.length;$('#meStats').textContent=days+' '+pl(days,'dzień','dni','dni')+' walki · '+wins+' '+pl(wins,'wygrana runda','wygrane rundy','wygranych rund');$('#meCats').textContent=S.cats&&S.cats.length?S.cats.filter(k=>CATS[k]).map(k=>CATS[k].label).join(' · '):'Wszystko po trochu';$('#meName').textContent=S.name||'Ja';$('#meReasons').innerHTML=S.reasons.map(r=>`<p style="margin:0;font-weight:700;font-size:15px">„${esc(r)}”</p>`).join('');calOff=0;calRender()};
+ const days=Math.max(1,Math.floor((Date.now()-dayStartOf(S.start))/DAY)+1),wins=S.loops.length+S.firstNo.length;$('#meStats').textContent=days+' '+pl(days,'dzień','dni','dni')+' walki · '+wins+' '+pl(wins,'wygrana runda','wygrane rundy','wygranych rund');$('#meCats').textContent=S.cats&&S.cats.length?S.cats.filter(k=>CATS[k]).map(k=>CATS[k].label).join(' · '):'Wszystko po trochu';$('#meName').textContent=S.name||'Ja';$('#meReasons').innerHTML=S.reasons.map(r=>`<p style="margin:0;font-weight:700;font-size:15px">„${esc(r)}”</p>`).join('')};
 $('#resetBtn').onclick=()=>{$('#resetAsk').hidden=false;$('#resetBtn').hidden=true};
 $('#resetNo').onclick=()=>{$('#resetAsk').hidden=true;$('#resetBtn').hidden=false};
 function setTgl(id,on){$(id).setAttribute('aria-checked',String(on))}
@@ -953,7 +941,7 @@ $('#tSound').onclick=()=>{S.mute=!S.mute;save();setTgl('#tSound',!S.mute);ac();i
 $('#tAmb').onclick=()=>{S.ambOff=!S.ambOff;save();setTgl('#tAmb',!S.ambOff);SFX.tick()};
 $('#tBuzz').onclick=()=>{S.noBuzz=!S.noBuzz;save();setTgl('#tBuzz',!S.noBuzz);buzz(20);SFX.tick()};
 $$('[data-lang]').forEach(b=>b.onclick=()=>{ac();setLang(b.dataset.lang);SFX.tick()});
-$('#resetYes').onclick=()=>{try{localStorage.removeItem(K)}catch(e){}S=fresh();S.lang=LANG;save();$('#nameIn').value='';go('o1')};
+$('#resetYes').onclick=()=>{cloudReset();try{localStorage.removeItem(K)}catch(e){}S=fresh();S.lang=LANG;save();$('#nameIn').value='';go('o1')};
 
 $('#doneHome').onclick=()=>{go('home');toast('+25 XP')};
 $('#doneStay').onclick=()=>{$('#done').hidden=true};
@@ -962,7 +950,7 @@ const EN={
 // onboarding
 'Pokonaj chętkę po swojemu. Bez wykładów, bez kasowania postępów.':'Beat the urge your way. No lectures, no lost progress.',
 'Mam 18+. Zaczynamy':"I'm 18+. Let's go",
-'Tylko dla dorosłych. Prototyp: twoje dane zostają na tym urządzeniu.':'Adults only. Prototype: your data stays on this device.',
+'Tylko dla dorosłych. Postępy zapisujemy na tym urządzeniu i w kopii zapasowej na serwerach w UE.':'Adults only. We save your progress on this device and in a backup on EU servers.',
 'Jak mamy się do ciebie zwracać?':'What should we call you?',
 'Imię albo ksywka':'Name or nickname','Dalej':'Next','Wstecz':'Back','Zamknij':'Close',
 'Ile zwykle palisz?':'How much do you usually smoke?',
@@ -1036,20 +1024,16 @@ const EN={
 'PORTFEL':'WALLET','Masz':'You have','Albo wydaj je…':'Or spend it…','Zmień, na co lubisz wydawać':'Change what you like spending on',
 'Liczymy od początku walki: twój zwykły dzień minus to, co faktycznie się zdarzyło. Gorszy dzień nigdy nie zabiera tego, co już odłożone.':"We count from day one: your usual day minus what actually happened. A rough day never takes away what's already saved.",
 // me & settings
-'Twoje powody':'Your reasons','Pn':'Mo','Wt':'Tu','Śr':'We','Cz':'Th','Pt':'Fr','Sb':'Sa','Nd':'Su','mniej niż zwykle':'fewer than usual','zwykły dzień':'regular day','dziś':'today','Poprzedni miesiąc':'Previous month','Następny miesiąc':'Next month','Ustaw swoje nawyki, a tu pojawią się Twoje dni.':'Set your habits and your days will show up here.','dzień poniżej Twojej normy':'day below your usual','dni poniżej Twojej normy':'days below your usual','Ustawienia':'Settings','Język':'Language','Dźwięki':'Sounds','Gry, przyciski, nagrody':'Games, buttons, rewards','Dźwięk otoczenia':'Background sound','Morze, wiatr i deszcz w Oknie':'Sea, wind and rain in Window','Wibracje':'Vibration','Delikatne stuknięcia przy grach':'Gentle taps during games','Twoje nawyki':'Your habits','Dane':'Data',
-'Prototyp: wszystko zapisuje się tylko w tej przeglądarce. Usuń dane, żeby przejść start jeszcze raz od zera.':'Prototype: everything is saved only in this browser. Delete your data to go through the start again.',
+'Twoje powody':'Your reasons','Ustawienia':'Settings','Język':'Language','Dźwięki':'Sounds','Gry, przyciski, nagrody':'Games, buttons, rewards','Dźwięk otoczenia':'Background sound','Morze, wiatr i deszcz w Oknie':'Sea, wind and rain in Window','Wibracje':'Vibration','Delikatne stuknięcia przy grach':'Gentle taps during games','Twoje nawyki':'Your habits','Dane':'Data',
+'Postępy zapisują się w tej przeglądarce i w kopii zapasowej na serwerach w UE. Usuń dane, żeby skasować obie kopie i przejść start jeszcze raz od zera.':'Your progress is saved in this browser and in a backup on EU servers. Delete your data to erase both copies and go through the start again.',
 'Usuń wszystkie dane':'Delete all data','Tak, usuń':'Yes, delete','Zostaw':'Keep it','Najwyższy poziom.':'Top level.','Brak danych':'No data yet',
 'Zapisane':'Saved','+25 XP':'+25 XP',
 // ranks
 'Rozgrzewka':'Warm-up','Sparing':'Sparring','Ring':'Ring','Twarda sztuka':'Tough Cookie','Nokaut':'Knockout','Pas mistrzowski':'Champion Belt','Legenda':'Legend'
 };
-const zlEN=v=>v.replace(/^(-?[\d\s ]+),(\d{2})(\s| )zł$/,(m,a,b)=>a.replace(/[\s ]/g,',')+'.'+b+' zł');
+const zlEN=v=>v.replace(/^(-?[\d\s ]+),(\d{2})(\s| )zł$/,(m,a,b)=>a.replace(/[\s ]/g,',')+'.'+b+' zł');
 const t1=k=>EN[k]!=null?EN[k]:k;
 const ENR=[
- [/^(Styczeń|Luty|Marzec|Kwiecień|Maj|Czerwiec|Lipiec|Sierpień|Wrzesień|Październik|Listopad|Grudzień) (\d{4})$/,m=>['January','February','March','April','May','June','July','August','September','October','November','December'][MNOM.indexOf(m[1])]+' '+m[2]],
- [/^(\d+) (\S+): (\d+) \(zwykle (\d+)\)$/,m=>['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][MGEN.indexOf(m[2])]+' '+m[1]+': '+m[3]+' (usually '+m[4]+')'],
- [/^Dziś: (\d+) \(zwykle (\d+)\)$/,m=>'Today: '+m[1]+' (usually '+m[2]+')'],
- [/^Od startu: (\d+)$/,m=>'Since you started: '+m[1]],
  [/^Hej, (.+)$/,m=>'Hey, '+m[1]],
  [/^Tryb walki, (.+)!$/,m=>'Game face on, '+m[1]+'!'],
  [/^Poz\. (\d+) · (.+)$/,m=>'Lv '+m[1]+' · '+t1(m[2])],
@@ -1078,7 +1062,7 @@ const ENR=[
  [/^Tym razem wygrał twój powód: „(.+)”\. Bez żadnej gry\.$/,m=>'Your reason won this time: “'+t1(m[1])+'”. No game needed.'],
  [/^(raz|razy) w tym tygodniu: „nie” już przy pierwszym pytaniu\. Twarda sztuka!$/,m=>(m[1]==='raz'?'time':'times')+' this week you said “no” at the first question. Tough cookie!'],
  [/^„(.+)”$/,m=>'“'+t1(m[1])+'”'],
- [/^-?[\d\s ]+,\d{2}(\s| )zł$/,m=>zlEN(m[0])]
+ [/^-?[\d\s ]+,\d{2}(\s| )zł$/,m=>zlEN(m[0])]
 ];
 let LANG='pl';
 function trText(k){let v=EN[k];if(v==null){const m=k.match(/^(.*?)([.!?…:]+)$/);if(m&&EN[m[1]]!=null)v=EN[m[1]]+m[2]}
@@ -1100,6 +1084,7 @@ function setLang(l){LANG=l==='en'?'en':'pl';S.lang=LANG;save();document.document
 trObs.observe($('#app'),{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:TR_ATTRS});
 setLang(S.lang||'pl');
 go(S.name&&S.reasons.length?(S.perDay?'home':'o2b'):'o1');
+cloudInit();
 }
 </script>
 </body>
